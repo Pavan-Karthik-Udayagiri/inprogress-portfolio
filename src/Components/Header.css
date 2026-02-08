@@ -1,0 +1,182 @@
+.navbar{
+    padding: 1rem 2rem;
+    background: linear-gradient(90deg, #1a237e, #283593);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+  
+.navbar.scrolled{
+    background: linear-gradient(90deg, #004d99, #3399ff);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+  
+.navbar-brand{
+    font-size: 1.75rem;
+    font-weight: bold;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    transition: color 0.3s ease-in-out;
+}
+  
+.navbar-brand:hover{
+    color: #ffcc00;
+}
+  
+.navbar-toggler{
+    background-color: #ffffff;
+    border: none;
+    border-radius: 0.25rem;
+    transition: background-color 0.3s ease-in-out;
+}
+  
+.navbar-toggler.active{
+    background-color: #ffcc00;
+}
+  
+.navbar-toggler-icon{
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%280, 0, 0, 1%29' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+  
+.navbar-toggler-icon::before{
+    content: '';
+    display: block;
+    width: 0;
+    height: 2px;
+    background: #ffcc00;
+    transition: width 0.3s ease-in-out;
+}
+  
+.navbar-toggler.active .navbar-toggler-icon::before{
+    width: 100%;
+}
+  
+.navbar-nav .nav-link{
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    margin-right: 2rem;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    transition: color 0.3s ease-in-out, transform 0.3s ease-in-out, text-shadow 0.3s ease-in-out;
+}
+  
+.navbar-nav .nav-link:hover{
+    color: #ffcc00;
+    transform: scale(1.1) translateY(-2px);
+    text-shadow: 0 2px 5px rgba(255, 204, 0, 0.5);
+}
+  
+.navbar-nav .nav-link:after{
+    content: '';
+    display: block;
+    width: 0;
+    height: 2px;
+    background: #ffcc00;
+    transition: width 0.3s ease-in-out;
+}
+  
+.navbar-nav .nav-link:hover:after{
+    width: 100%;
+}
+  
+.navbar-nav .nav-link:active{
+    color: #ff9900;
+    transform: scale(0.95);
+}
+  
+.navbar-nav .nav-item.active .nav-link,
+  .navbar-nav .nav-link.active{
+    color: #ffcc00;
+}
+  
+.navbar-title{
+    color: #ffffff;
+    font-size: 2.5vw;
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    margin: 0 0 0 2rem;
+    position: relative;
+    transition: color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+  
+.navbar-title::after{
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #ffcc00;
+    bottom: -5px;
+    left: 0;
+    transition: width 0.3s ease-in-out;
+}
+  
+.navbar-title:hover::after{
+    width: 100%;
+}
+  
+.navbar-title:hover{
+    color: #ffcc00;
+    transform: scale(1.05);
+}
+/* ========== Responsive Design ========== */
+  
+/* For large desktops/laptops (<= 1200px) */
+@media (max-width: 1200px){
+    .navbar-title{
+      font-size: 2rem;
+      margin: 0 0 0 1.5rem;
+    }
+}
+  
+/* For medium devices like tablets (<= 992px) */
+@media (max-width: 992px){
+    .navbar{
+      padding: 0.5rem 1rem;
+    }
+    .navbar-nav{
+      text-align: center;
+    }
+    .navbar-nav .nav-link{
+      margin: 0.5rem 0;
+    }
+    .navbar-nav .nav-item{
+      margin-bottom: 0.5rem;
+    }
+    .navbar-title{
+      font-size: 2rem;
+    }
+}
+  
+/* For smaller tablets like iPad Mini (<= 768px) */
+@media (max-width: 768px){
+    .navbar-title{
+      font-size: 2rem;
+      margin: 0 0 0 1rem;
+    }
+}
+  
+/* For mobile devices like iPhone SE or Pixel (<= 576px) */
+@media (max-width: 576px){
+    .navbar-title{
+      font-size: 1.5rem;
+      margin: 0 0 0 0.15rem;
+    }
+    .navbar-nav .nav-link{
+      font-size: 1.45rem;
+    }
+}
+  
+/* For very small screens or foldable devices (<= 400px) */
+  @media (max-width: 400px){
+    .navbar{
+      padding: 0.5rem 0.5rem;
+    }
+    .navbar-title{
+      font-size: 1.3rem;
+      margin: 0;
+    }
+    .navbar-nav .nav-link{
+      font-size: 1.3rem;
+      margin-right: 0.5rem;
+    }
+}  

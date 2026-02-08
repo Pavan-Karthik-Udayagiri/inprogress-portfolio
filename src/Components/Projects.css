@@ -1,0 +1,237 @@
+.projects-container{
+  padding: 2rem;
+}
+
+.projects-heading{
+  font-size: 2.5rem;
+  color: #1abc9c;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.project-box{
+  border: 4px solid #1abc9c;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  background-color: #1b263b;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  color: white;
+}
+
+.virat-kohli-quiz.project-box{
+  border-color: #ff3b30;
+}
+
+.virat-kohli-quiz .project-title{
+  color: #ff3b30;
+}
+
+.icc-odi-world-cup.project-box{
+  border-color: #f1c40f;
+}
+
+.icc-odi-world-cup .project-title{
+  color: #f1c40f;
+}
+
+.karthik-playlist.project-box{
+  border-color: #00bfff;
+}
+
+.karthik-playlist .project-title{
+  color: #00bfff;
+}
+
+.project-title{
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.project-description{
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.img-placeholder{
+  background-color: #ecf0f1;
+  border: 2px dashed #bdc3c7;
+  color: #7f8c8d;
+  text-align: center;
+  padding: 2rem;
+  font-style: italic;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.virat-kohli-quiz .project-image,
+.icc-odi-world-cup .project-image,
+.karthik-playlist .project-image{
+  border: 4px solid #2ecc71;
+  border-radius: 8px;
+}
+
+.btn-demo,
+.btn-code{
+  display: inline-block;
+  margin: 0.5rem;
+  padding: 0.7rem 1.5rem;
+  font-weight: bold;
+  border: 2px solid transparent;
+  border-radius: 50px;
+  text-decoration: none;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  background-size: 200% auto;
+}
+
+.btn-demo{
+  background-image: linear-gradient(to right, #3498db 0%, #6dd5fa 51%, #3498db 100%);
+  border: 2px solid #3498db;
+}
+
+.btn-demo:hover{
+  background-position: right center;
+  border-color: #2980b9;
+  box-shadow: 0 12px 20px rgba(52, 152, 219, 0.4);
+  transform: translateY(-3px);
+}
+
+.btn-code{
+  background-image: linear-gradient(to right, #2ecc71 0%, #27ae60 51%, #2ecc71 100%);
+  border: 2px solid #2ecc71;
+}
+
+.btn-code:hover{
+  background-position: right center;
+  border-color: #27ae60;
+  box-shadow: 0 12px 20px rgba(46, 204, 113, 0.4);
+  transform: translateY(-3px);
+}
+
+/* Very small screens (<=400px) */
+@media (max-width: 400px){
+  .projects-heading{
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+  }
+  .project-title{
+    font-size: 1.5rem !important;
+  }
+  .project-description{
+    font-size: 0.95rem;
+  }
+  .project-box{
+    padding: 1rem;
+  }
+  .project-image{
+    width: 100%;
+    height: auto;
+  }
+  .btn-demo,
+  .btn-code{
+    width: 100%;
+    font-size: 0.9rem;
+    padding: 0.5rem;
+    border-radius: 40px;
+  }
+}
+
+/* Small mobile devices (401px - 576px) */
+@media (max-width: 576px){
+  .projects-heading{
+    font-size: 2rem;
+  }
+  .project-title{
+    font-size: 1.3rem;
+  }
+  .project-description{
+    font-size: 1rem;
+  }
+  .project-box{
+    padding: 1.2rem;
+  }
+  .btn-demo,
+  .btn-code{
+    width: 100%;
+    font-size: 1rem;
+    padding: 0.6rem 1.2rem;
+    border-radius: 45px;
+  }
+}
+
+/* Tablets like iPad Mini (577px - 768px) */
+@media (max-width: 768px){
+  .projects-heading{
+    font-size: 2.2rem;
+  }
+  .project-title{
+    font-size: 1.4rem;
+  }
+  .project-description{
+    font-size: 1.05rem;
+  }
+  .project-box{
+    padding: 1.4rem;
+  }
+  .btn-demo,
+  .btn-code{
+    font-size: 1rem;
+    padding: 0.7rem 1.3rem;
+    border-radius: 48px;
+  }
+}
+
+/* Medium devices like iPad Air (769px - 992px) */
+@media (max-width: 992px){
+  .projects-heading{
+    font-size: 2.4rem;
+  }
+  .project-title{
+    font-size: 1.6rem;
+  }
+  .project-description{
+    font-size: 1.1rem;
+  }
+  .project-box{
+    padding: 1.5rem;
+  }
+  .btn-demo,
+  .btn-code{
+    font-size: 1.05rem;
+    padding: 0.75rem 1.5rem;
+  }
+}
+
+/* Larger tablets and small laptops (993px - 1200px) */
+@media (max-width: 1200px){
+  .projects-heading{
+    font-size: 2.6rem;
+  }
+  .project-title{
+    font-size: 1.7rem;
+  }
+  .project-description{
+    font-size: 1.15rem;
+  }
+  .btn-demo,
+  .btn-code{
+    font-size: 1.1rem;
+    padding: 0.8rem 1.6rem;
+  }
+}
+
+/* Very large screens (>1200px) */
+@media (min-width: 1201px){
+  .btn-demo,
+  .btn-code{
+    font-size: 1.15rem;
+    padding: 0.9rem 1.8rem;
+  }
+}

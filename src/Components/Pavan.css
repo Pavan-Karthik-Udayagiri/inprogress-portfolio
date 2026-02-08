@@ -1,0 +1,153 @@
+body{
+  background-color: #000;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+#Pavan{
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem 1rem;
+}
+
+.img-thumbnail{
+  border-radius: 50%;
+  border: 4px solid #4CAF50; 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  object-fit: cover;
+  background-color: #000; 
+}
+
+#Intro{
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: white;
+}
+
+.highlight-name{
+  color: #f39c12;
+}
+
+.information{
+  margin-top: 2rem;
+  padding: 0 1rem;
+}
+
+.text{
+  color: white;
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+/* For very small screens or foldable devices (<=400px) */
+@media (max-width: 400px){
+  #Intro{
+    font-size: 1.5rem;
+  }
+  
+  .text{
+    font-size: 1.1rem !important;
+    line-height: 1.6;
+  }
+  
+  .img-thumbnail{
+    width: 200px;
+    height: 200px;
+    border-width: 3px;
+  }
+  
+  #Pavan{
+    padding: 1rem 0.5rem;
+  }
+  
+  .information{
+    margin-top: 1rem;
+    padding: 0 0.5rem;
+  }
+}
+
+/* For mobile devices like iPhone SE or Pixel (401px-576px) */
+@media (min-width: 401px) and (max-width: 576px){
+  #Intro{
+    font-size: 1.8rem;
+  }
+  
+  .text{
+    font-size: 1.2rem;
+    line-height: 1.7;
+  }
+  
+  .img-thumbnail{
+    width: 200px;
+    height: 200px;
+  }
+  
+  #Pavan{
+    padding: 1.5rem 0.75rem;
+  }
+}
+
+/* For smaller tablets like iPad Mini (577px-768px) */
+@media (min-width: 577px) and (max-width: 768px){
+  #Intro{
+    font-size: 2rem;
+  }
+  
+  .text{
+    font-size: 1.5rem;
+  }
+  
+  .img-thumbnail{
+    width: 200px;
+    height: 200px;
+  }
+}
+
+/* For medium devices like tablets (769px-992px) */
+@media (min-width: 769px) and (max-width: 992px){
+  #Intro{
+    font-size: 2.2rem;
+  }
+  
+  .text{
+    font-size: 1.5rem;
+  }
+  
+  .img-thumbnail{
+    width: 225px;
+    height: 225px;
+  }
+}
+
+/* For large desktops/laptops (993px-1200px) */
+@media (min-width: 993px) and (max-width: 1200px){
+  #Intro{
+    font-size: 2.3rem;
+  }
+  
+  .text{
+    font-size: 1.4rem;
+  }
+  
+  .img-thumbnail{
+    width: 250px;
+    height: 250px;
+  }
+}
+
+/* For extra large screens (>1200px) */
+@media (min-width: 1201px){
+  #Intro{
+    font-size: 2.5rem;
+  }
+  
+  .text{
+    font-size: 1.5rem;
+  }
+  
+  .img-thumbnail{
+    width: 250px;
+    height: 250px;
+  }
+}
